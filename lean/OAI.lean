@@ -903,6 +903,7 @@ import OAI.RepresentationTheory.VertexAlgebra.Main
 import OAI.RingTheory.BassTrace.Main
 import OAI.RingTheory.BassTrace.TorsionFree
 import OAI.RingTheory.DirectFiniteness.FinitelyPresented
+import OAI.RingTheory.DirectFiniteness.Idempotent
 import OAI.RingTheory.DirectFiniteness.Main
 import OAI.RingTheory.DivisionRing.FiniteDescent
 import OAI.RingTheory.FormalGroup.Main
